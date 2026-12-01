@@ -13,7 +13,12 @@ What I designed for as the product owner:
 - **Privacy by design.** Users see only other users' public profile fields; birth dates are visible only to their owner. Row-level security on every table: users can change only their own data, and all AI-generated content is written server-side.
 - **Trust and safety.** Stories about real harm get a respectful take, never a joke. Takes must keep the article's facts straight, and on-demand requests are screened and rate-limited.
 - **Cost discipline.** Free tiers wherever possible; each AI model is matched to the job.
-- **Learning from users.** 18 TestFlight builds since August, with tester feedback driving changes such as renaming the signs and their voices.
+- **Learning from users.** 23 TestFlight builds since August, with tester feedback driving changes such as renaming the signs and their voices.
+
+## Also building
+
+- **[Humanity Moment of the Day](https://github.com/miken12r/AI4S).** Posts drawn from poetry, music, fiction, and art, written to interrupt business-focused LinkedIn feeds. Mostly prompt work, with a metrics log to learn which posts land.
+- **An early-stage security product** in a private repo. Happy to talk about it in interviews.
 
 ## Writing
 
